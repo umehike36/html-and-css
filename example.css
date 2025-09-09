@@ -1,0 +1,27 @@
+*{
+	background-color: rgba(255, 102, 255, 0.69)
+}
+h1{
+	color: blueviolet;
+}
+
+
+h2{
+	/*color: rgb(155, 166, 165);*/
+	color: rgba(255, 0, 0, 0.3);
+}
+
+h3{
+	background-color: rgb(51, 102, 255);
+	color: #ff00d4;
+}
+h4{
+	color: hsl(142, 47%, 44%);
+}
+
+
+div{
+	width: 100px;
+	height: 100px;
+	background-color: #ff00d4;
+}

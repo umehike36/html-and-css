@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>spinn</title>
+</head>
+ <style>
+	#loader{
+		position: absolute;
+		z-index: 1;
+		width: 120px;
+		height: 120px;
+		left: 40%;
+		top: 25%;
+		border: 16px solid #f3f3f3;
+		border-radius: 50%;
+		border-top: 16px solid #000;
+		animation: spin 2s linear infinite;
+	}
+
+
+	@keyframes spin {
+		0%{ transform: rotate(0deg);}
+		100%{ transform: rotate(360deg);}
+	}
+
+	.animate-bottom {
+		position: relative;
+	  animation-name: animatebottom;
+		animation-duration: 1s;
+	}
+
+	@keyframes animatebottom {
+		from { bottom: -100px; opacity: 0;}
+		to { bottom: 0px; opacity: 2;}
+	}
+
+	#myDiv {
+		display: none;
+		text-align: center;
+		justify-content: center;
+	}
+
+ </style>
+<body>
+
+<div id="loader"></div>
+
+<div style="display: none;" id="myDiv" class="animate-bottom">
+	<h1>Toda!</h1>
+	<p>Some text in my newly loaded page...</p>
+</div>
+
+<script>
+	let mySpin = setTimeout(showPage , 3000)
+
+
+	function showPage() {
+	   document.getElementById("loader").style.display = "none";
+		 document.getElementById("myDiv").style.display  = "block"
+	}
+
+
+</script>
+	
+</body>
+</html>

@@ -1,0 +1,610 @@
+*{
+	margin: 0;
+	padding: 0;
+	border: none;
+	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p{
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	padding-left: 10px;
+	font-weight: bold;
+	font-size: 18px;
+	margin-bottom: 10px;
+}
+h1{
+	font-size: 20px;
+	font-weight: bold;
+}
+.container1{
+	background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGqiRsQzYVEAwTLEPEx5TSYlS3CvmWz3DERA&s");
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	}
+
+.header{
+	width: 100%;
+	height: 10vh;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	top: 0;
+	left: 0;
+	scroll-behavior: smooth;
+	position: fixed;
+	background-color: #ffffff;
+	box-shadow: 0  4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+	z-index: 1;
+}
+.overlay{
+	margin-bottom: 2%;
+	list-style: none;
+	display: flex;
+	text-align: center;
+	justify-content: center;
+}
+.overlay a{
+	padding-left: 40px;
+}
+.overlay a{
+	text-decoration: none;
+	color: #000;
+}
+.overlay  a:hover{
+	color: red;
+	transition: 0.5s;
+}
+form{
+	color: aliceblue;
+	padding: 5px 15px;
+	border-radius: 20px;
+	margin-left: 25px;
+	cursor: pointer;
+	font-weight: bold;
+}
+.log-in{
+	font-size: 14px;
+	background-color: aqua;
+	border-radius: 10px;
+	color: #000;
+}
+.sign-up{
+	font-size: 14px;
+	background-color: brown;
+	border-radius: 10px;
+}
+.seconed-section1 img{
+	display: none;
+}
+.aside-page1 {
+	width: 70%;
+	text-align: center;
+	justify-content: center;
+}
+p{
+	margin-bottom: 10px;
+}
+
+.logo{
+	width: 50px;
+	height: 40px;
+	padding-left: 10px;
+}
+
+.container1{
+	color: white;
+}
+.section{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.section{
+	padding-right: 10px;
+}
+
+.container1{
+	padding: 20px;
+}
+
+
+.seconed-section1{
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 20px;
+	top: -3;
+}
+.select-button {
+	width: 30vh;
+	height: 35px;
+	font-size: 15px;
+	margin-bottom: 10px;
+	margin-right: 20px;
+	border-radius: 20px;
+	cursor: pointer;
+	font-weight: bold;
+	background-color: aqua;
+}
+.view-button {
+	width: 30vh;
+	height: 35px;
+	font-size: 15px;
+	margin-bottom: 10px;
+	margin-right: 20px;
+	border-radius: 20px;
+	cursor: pointer;
+	font-weight: bold;
+	background-color: brown;
+	color: aliceblue;
+}
+.bar-menu{
+	display: none;
+}
+.tasty-meal{
+	background-color: aqua;
+	padding: 0 10px;
+	color: #000;
+	border-radius: 5px;
+}
+.aside-page1 h1{
+	font-size: 56px;
+	padding: 8px;
+}
+.deliver-discription{
+	width: 75%;
+	text-align: center;
+	justify-content: space-between;
+}
+.seconed-section2{
+	width: 90%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 20px;
+}
+.seconed-section2{
+	padding: 10px;
+}
+.seconed-section2 img{
+	width: 40vh;
+	height: 40vh;
+	box-shadow: 0  4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+	border-radius: 500%;
+}
+
+.contact-us{
+	width: 20vh;
+	height: 30px;
+	font-size: 13px;
+	border-radius: 20px;
+	margin-bottom: 10px;
+	cursor: pointer;
+	font-weight: bold;
+	background-color: aqua;
+	
+}
+.view-menu {
+	width: 20vh;
+	height: 30px;
+	font-size: 13px;
+	border-radius: 20px;
+	cursor: pointer;
+	font-weight: bold;
+	background-color: brown;
+	color: aliceblue;
+}
+.container3{
+	padding: 10px;
+}
+.foody-meal {
+	padding-bottom: 30px;
+}
+.foody-meal{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 40px;
+	font-family: 'Courier New', Courier, monospace;
+	font-weight: 600;
+}
+.foody-meal span{
+	color: brown;
+}
+.seconed-section3{
+	width: 100%;
+	height: 80%;
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.deliver-discription h1{
+	font-size: 40px;
+}
+.seconed-section3 p{
+	font-size: 15px;
+	font-weight: bold;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	padding-bottom: 20px;
+}
+.seconed-section3 img{
+	width: 190px;
+	height: 190px;
+	box-shadow: 0  4px 8px 0 rgba(255, 145, 34, 0.6), 0 6px 20px 0 rgba(250, 152, 47, 0.19);
+	border-radius: 100px;
+	margin: 10px;
+}
+.seconed-section3 h2{
+	font-size: 35px;
+	padding-left: 30px;
+}
+.vertical-center{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.vertical-center button{
+	width: 35vh;
+	height: 50px;
+	font-size: 15px;
+	margin-bottom: 10px;
+	margin-right: 20px;
+	border-radius: 20px;
+	cursor: pointer;
+	font-weight: bold;
+	background-color: brown;
+	color: aliceblue;
+}
+.container4{
+	width: auto;
+	height: 70vh;
+	margin: 0 15px;
+	background-color: black;
+	color: gray;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.seconed-section4{
+	display: grid;
+  grid-template-columns: repeat(3, 1fr);
+	justify-content: space-between;
+	gap: 20px;
+	padding: 30px;
+}
+.seconed-section4 img{
+	width: 200px;
+	height: 200px;
+	border-radius: 100px;
+	box-shadow: 5px 5px 10px;
+}
+.seconed-section4 p{
+	width: 65%;
+	font-size: 15px;
+	font-weight: bold;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	line-height: 1.3rem;
+	padding-top: 10px;
+}
+.seconed-section4 span{
+	color: bisque;
+}
+
+footer{
+	width: auto;
+	height: 30vh;
+	margin: 10px;
+	padding: 10px;
+	display: grid;
+	grid-template-columns: auto auto auto;
+	gap: 10;
+	padding: 100px 0 0 50px;
+	line-height: 2.5rem;
+}
+footer h1{
+	font-size: 18px;
+	font-weight: bold;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+footer p {
+	font-size: 15px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.closebtn{
+	display: none;
+}
+.navbar{
+	display: none;
+}
+
+	.animate {
+	  animation-name: animate;
+		animation-duration: 1s;
+	}
+
+	@keyframes animate {
+		from { top: -100px; opacity: 0;}
+		to { bottom: 0px; opacity: 1s;}
+	}
+
+	
+	.animate-top {
+		position: relative;
+	  animation-name: animatetop;
+		animation-duration: 1s;
+	}
+
+	@keyframes animatetop{
+		from { top: -50px; opacity: 0;}
+		to { top: 0px; opacity: 1s;}
+	}
+
+	.animate-bottom {
+	  animation-name: animatebottom;
+		animation-duration: 1s;
+	}
+
+	@keyframes animatebottom {
+		from { top: -50px; opacity: 0;}
+		to { top: 0px; opacity: 1s;}
+	}
+
+	.animate-right {
+		position: relative;
+	  animation-name: animateright;
+		animation-duration: 1s;
+	}
+
+	@keyframes animateright{
+		from { right: -50px; opacity: 0;}
+		to { right: 0px; opacity: 1s;}
+	}
+
+
+	.animate-left {
+		position: relative;
+	  animation-name: animateleft;
+		animation-duration: 1s;
+	}
+
+	@keyframes animateleft{
+		from { left: -100px; opacity: 0;}
+		to { left: 0px; opacity: 1s;}
+	}
+
+
+
+
+
+
+@media screen and (max-width: 789px) {
+	.header{
+		position: fixed;
+		background-color: rgb(255, 255, 255);
+	}	
+	.overlay {
+		height: 0%;
+		width: 100%;
+		position: fixed;
+		z-index: 1;
+		top: 0;
+		left: 0;
+		background-color: rgb(0,0,0);
+		background-color: rgba(0,0,0, 0.9);
+		overflow-y: hidden;
+		transition: 0.5s;
+	}
+	
+	.overlay-content {
+		position: relative;
+		top: 25%;
+		width: 100%;
+		text-align: center;
+		margin-top: 30px;
+	}
+	
+	.overlay a {
+		padding: 8px;
+		text-decoration: none;
+		font-size: 36px;
+		color: #818181;
+		display: block;
+		transition: 0.3s;
+	}
+	.overlay a:hover, .overlay a:focus {
+		color: #f1f1f1;
+	}
+
+	.overlay .closebtn {
+		position: absolute;
+		top: 20px;
+		right: 45px;
+		font-size: 60px;
+	}
+	.navbar{
+		position: absolute;
+		display: block;
+		right: 0;
+		padding: 10px;
+	}
+	form{
+		display: none;
+	}
+	.bar-menu{
+		width: 25px;
+		height: 25px;
+		display: block;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		cursor: pointer;
+	}
+	.select-button {
+		width: 25vh;
+		height: 30px;
+		font-size: 13px;
+		border-radius: 20px;
+		cursor: pointer;
+		font-weight: bold;
+		background-color: aqua;
+		margin-bottom: 10px;
+	}
+	.view-button {
+		width: 25vh;
+		height: 30px;
+		font-size: 13px;
+		border-radius: 20px;
+		cursor: pointer;
+		font-weight: bold;
+		background-color: brown;
+		color: aliceblue;
+		margin-left: 5px;
+	}
+	.aside-page1 h1{
+		font-size: 40px;
+	}
+	p{
+		font-size: 15px;
+	}
+	.log-in,
+	.sign-up{
+		display: none;
+	}
+	.container1{
+		padding:30px 20px;
+	}
+	
+	.seconed-section1, 
+	.seconed-section2{
+		width: auto;
+		height: 80vh;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 20px;
+	}
+	.container1 img{
+	 width: 200px;
+	 height: 200px;
+	}
+	.deliver-discription h1{
+		font-size: 30px;
+		padding: 5px 10px;
+	}
+	
+	.seconed-section2 img{
+		width: 30vh;
+		height: 30vh;
+		box-shadow: 0  4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+		border-radius: 500%;
+	}
+	.view-menu ,
+	.contact-us {
+		font-size: 13px;
+		margin-left: 8px;
+	}
+	.seconed-section3{
+		width: 100%;
+		height: 100%;
+		display: block;
+	}
+	.seconed-section3 h2{
+		font-size: 35px;
+		padding-left: 30px;
+		padding-bottom: 10px;
+	}
+	.Variety, .Quality{
+		margin-bottom: 20px;
+	}
+	.vertical-center button{
+		display: none;
+	}
+	.container4{
+		width: auto;
+		height: 70%;
+		margin: 0 15px;
+		background-color: black;
+		color: gray;
+	}
+	.seconed-section4{
+		display: grid;
+		grid-template-columns: auto auto;
+		gap: 20px;
+		padding: 20px;
+	}
+	.seconed-section4 img{
+		width: 180px;
+		height: 180px;
+		border-radius: 100%;
+		box-shadow: 5px 5px 10px;
+	}
+	.seconed-section4 p{
+		width: 100%;
+		font-size: 13px;
+		font-weight: bold;
+		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+		line-height: 1.3rem;
+		padding-top: 10px;
+	}
+	footer{
+		width: auto;
+		height: 30vh;
+		margin: 10px;
+		padding: 10px;
+		display: flex;
+    gap: 20px;
+		padding: 30px 0 30px 30px;
+		line-height: 2rem;
+	}
+
+	footer h1{
+		font-size: 16px;
+		font-weight: bold;
+		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	}
+	footer p {
+		font-size: 11px;
+		font-weight: bold;
+		font-family: Arial, Helvetica, sans-serif;
+	}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
